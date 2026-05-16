@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Backgammon Ledger — Alex vs Jeff</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="header-inner">
+        <div class="header-logo">
+          <span class="dice">&#9861;</span>
+          <div>
+            <h1 class="header-title">Backgammon Ledger</h1>
+            <p class="header-subtitle">Alex &amp; Jeff &mdash; 20 pesos a game</p>
+          </div>
+        </div>
+        <button class="btn-ghost" id="resetBtn" title="Clear all data">Reset All</button>
+      </div>
+    </header>
+
+    <main class="main">
+
+      <!-- Balance Card -->
+      <section class="balance-section">
+        <div class="balance-card" id="balanceCard">
+          <div class="balance-label" id="balanceLabel">Loading…</div>
+          <div class="balance-amount" id="balanceAmount">$0</div>
+          <div class="balance-meta" id="balanceMeta"></div>
+          <button class="btn-settle" id="settleBtn">Settle Up</button>
+        </div>
+      </section>
+
+      <!-- Player Stats -->
+      <section class="stats-section">
+        <div class="stat-card stat-alex">
+          <div class="stat-avatar">A</div>
+          <div class="stat-name">Alex</div>
+          <div class="stat-wins" id="alexWins">0 wins</div>
+          <div class="stat-net" id="alexNet">$0</div>
+        </div>
+        <div class="stat-divider">VS</div>
+        <div class="stat-card stat-jeff">
+          <div class="stat-avatar">J</div>
+          <div class="stat-name">Jeff</div>
+          <div class="stat-wins" id="jeffWins">0 wins</div>
+          <div class="stat-net" id="jeffNet">$0</div>
+        </div>
+      </section>
+
+      <!-- New Game Panel -->
+      <section class="new-game-section">
+        <h2 class="section-title">Record Game</h2>
+
+        <div class="game-options">
+          <div class="option-group">
+            <label class="option-label">Doubling Cube</label>
+            <div class="toggle-group" id="doublingGroup">
+              <button class="toggle active" data-value="1">1&times;</button>
+              <button class="toggle" data-value="2">2&times;</button>
+              <button class="toggle" data-value="4">4&times;</button>
+              <button class="toggle" data-value="8">8&times;</button>
+            </div>
+          </div>
+
+          <div class="option-group">
+            <label class="option-label">Win Type</label>
+            <div class="toggle-group" id="winTypeGroup">
+              <button class="toggle active" data-value="normal">Normal</button>
+              <button class="toggle" data-value="gammon">Gammon</button>
+              <button class="toggle" data-value="backgammon">Backgammon</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="stake-preview">
+          Stake: <span class="stake-amount" id="stakePreview">$20</span>
+        </div>
+
+        <div class="winner-btns">
+          <button class="btn-winner btn-alex" id="alexWonBtn">
+            <span class="btn-winner-name">Alex</span>
+            <span class="btn-winner-sub">Won</span>
+          </button>
+          <button class="btn-winner btn-jeff" id="jeffWonBtn">
+            <span class="btn-winner-name">Jeff</span>
+            <span class="btn-winner-sub">Won</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- History -->
+      <section class="history-section">
+        <div class="history-header">
+          <h2 class="section-title">Game History</h2>
+          <span class="history-count" id="historyCount">0 games</span>
+        </div>
+        <div class="history-list" id="historyList">
+          <div class="history-empty">No games yet. Start playing!</div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Settle Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <div class="modal-title">Settle Up?</div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-actions">
+        <button class="btn-ghost" id="modalCancel">Cancel</button>
+        <button class="btn-confirm" id="modalConfirm">Confirm Settlement</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
