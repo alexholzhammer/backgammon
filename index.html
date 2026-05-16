@@ -24,6 +24,15 @@
         </div>
         <button class="btn-ghost" id="resetBtn" title="Clear all data">Reset All</button>
       </div>
+      <!-- Triangular points strip -->
+      <div class="points-row" aria-hidden="true">
+        <div class="pt pt-a"></div><div class="pt pt-b"></div>
+        <div class="pt pt-a"></div><div class="pt pt-b"></div>
+        <div class="pt pt-a"></div><div class="pt pt-b"></div>
+        <div class="pt pt-a"></div><div class="pt pt-b"></div>
+        <div class="pt pt-a"></div><div class="pt pt-b"></div>
+        <div class="pt pt-a"></div><div class="pt pt-b"></div>
+      </div>
     </header>
 
     <main class="main">
@@ -41,14 +50,18 @@
       <!-- Player Stats -->
       <section class="stats-section">
         <div class="stat-card stat-alex">
-          <div class="stat-avatar">A</div>
+          <div class="stat-avatar stat-avatar-light">A</div>
           <div class="stat-name">Alex</div>
           <div class="stat-wins" id="alexWins">0 wins</div>
           <div class="stat-net" id="alexNet">$0</div>
         </div>
-        <div class="stat-divider">VS</div>
+        <div class="stat-divider">
+          <div class="dice-pip">&#9856;</div>
+          <span>VS</span>
+          <div class="dice-pip">&#9861;</div>
+        </div>
         <div class="stat-card stat-jeff">
-          <div class="stat-avatar">J</div>
+          <div class="stat-avatar stat-avatar-dark">J</div>
           <div class="stat-name">Jeff</div>
           <div class="stat-wins" id="jeffWins">0 wins</div>
           <div class="stat-net" id="jeffNet">$0</div>
@@ -86,10 +99,12 @@
 
         <div class="winner-btns">
           <button class="btn-winner btn-alex" id="alexWonBtn">
+            <div class="btn-checker btn-checker-light"></div>
             <span class="btn-winner-name">Alex</span>
             <span class="btn-winner-sub">Won</span>
           </button>
           <button class="btn-winner btn-jeff" id="jeffWonBtn">
+            <div class="btn-checker btn-checker-dark"></div>
             <span class="btn-winner-name">Jeff</span>
             <span class="btn-winner-sub">Won</span>
           </button>
@@ -108,6 +123,17 @@
       </section>
 
     </main>
+
+    <!-- Bottom points strip -->
+    <div class="points-row points-row-up" aria-hidden="true">
+      <div class="pt pt-a"></div><div class="pt pt-b"></div>
+      <div class="pt pt-a"></div><div class="pt pt-b"></div>
+      <div class="pt pt-a"></div><div class="pt pt-b"></div>
+      <div class="pt pt-a"></div><div class="pt pt-b"></div>
+      <div class="pt pt-a"></div><div class="pt pt-b"></div>
+      <div class="pt pt-a"></div><div class="pt pt-b"></div>
+    </div>
+
   </div>
 
   <!-- Toast -->
